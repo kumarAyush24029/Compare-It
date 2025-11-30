@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CompareIt - Find the Best Price</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <canvas id="networkCanvas" class="network-background"></canvas>
+
+      <header class="header">
+        <div class="logo">
+          <span class="text-yellow">Compare</span
+          ><span class="text-green">It</span>
+        </div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="main-content">
+        <!-- CompareIt title -->
+        <h1 class="title">
+          <span class="text-yellow">C</span>
+          <span class="text-yellow">o</span>
+          <span class="text-yellow">m</span>
+          <span class="text-yellow">p</span>
+          <span class="text-yellow">a</span>
+          <span class="text-yellow">r</span>
+          <span class="text-yellow">e</span>
+          <span class="text-green">I</span>
+          <span class="text-green">t</span>
+        </h1>
+
+        <!-- Animated slogan -->
+        <div class="typewriter-container">
+          <span id="typewriterText" class="typewriter-text"></span>
+          <span class="typing-cursor"></span>
+        </div>
+
+        <!-- Search form replaced -->
+        <div class="main-content">
+          <div class="search-container">
+            <div class="container">
+              <h1 class="title">Compare Product Prices</h1>
+              <div class="search-form">
+                <div class="search-input-wrapper">
+                  <input
+                    type="text"
+                    id="queryInput"
+                    class="search-input"
+                    placeholder="Enter product name..."
+                  />
+                </div>
+                <div>
+                  <button class="compare-btn" onclick="compareProduct()">
+                    Compare
+                  </button>
+                </div>
+              </div>
+              <div id="summary" id="summary" style="margin-top: 1rem"></div>
+              <div id="results" id="results" style="margin-top: 1.5rem"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- How It Works section -->
+        <div class="how-it-works-section">
+          <h2 class="section-title">
+            <span class="gradient-text">How It Works</span>
+          </h2>
+
+          <div class="info-container">
+            <div class="info-grid">
+              <div class="info-card">
+                <div class="info-icon-container blue-bg">
+                  <i class="fas fa-search info-icon blue-text"></i>
+                </div>
+                <h3 class="info-title">Search Any Product</h3>
+                <p class="info-text">
+                  Enter the name of any product you're looking to purchase.
+                </p>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon-container purple-bg">
+                  <i class="fas fa-bolt info-icon purple-text"></i>
+                </div>
+                <h3 class="info-title">Live Price Comparison</h3>
+                <p class="info-text">
+                  We fetch real-time prices from top e-commerce sites instantly.
+                </p>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon-container green-bg">
+                  <i class="fas fa-tag info-icon green-text"></i>
+                </div>
+                <h3 class="info-title">Find Best Deals</h3>
+                <p class="info-text">
+                  Compare prices, check images and click through to buy at the
+                  best price.
+                </p>
+              </div>
+            </div>
+
+            <div class="info-footer">
+              <p class="info-description">
+                CompareIt scans top online retailers to find the best prices for
+                any product you search. We display product images, prices, and
+                direct links to the stores so you can make an informed purchase
+                decision.
+              </p>
+              <div class="savings-badge">
+                <i class="fas fa-percent"></i>
+                Save up to 50% on your online shopping
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="copyright">
+            © <span id="currentYear"></span> CompareIt. All rights reserved.
+          </div>
+          <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
